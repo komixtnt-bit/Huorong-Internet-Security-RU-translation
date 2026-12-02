@@ -1,4 +1,4 @@
-# Huorong RU Translation
+# Huorong RU Translation : Русификатор huorong internet security
 
 **⚠️ Важно:** Установка возможна только в безопасном режиме Windwis *Safe Mode*.
 
