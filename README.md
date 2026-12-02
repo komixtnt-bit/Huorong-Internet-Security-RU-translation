@@ -1,4 +1,4 @@
-# 🇷🇺 Huorong RU Translation
+# Huorong RU Translation
 
 **⚠️ Важно:** Установка возможна **только в Safe Mode**. В обычной загрузке файлы не изменятся.
 
